@@ -1,5 +1,5 @@
 <a href="https://dimitrilory44.github.io">
-  <img src="https://dimitrilory44.github.io/img/og-image.png" alt="Dimitri Lory, développeur Full Stack Java : Spring Boot, Angular, Vue.js" width="100%">
+  <img src="https://dimitrilory44.github.io/img/og-image.png" alt="Dimitri Lory, développeur Full Stack Java, en formation AI Engineer" width="100%">
 </a>
 
 <p align="center">
@@ -10,14 +10,16 @@
 </p>
 
 <p align="center">
-  🟢 <b>Disponible immédiatement</b> · CDI · Nantes et alentours · hybride
+  🟢 <b>Disponible à l'été 2027</b> · CDI · Nantes et alentours · hybride
 </p>
 
 ---
 
 ## 👨‍💻 À propos
 
-Je conçois et fais évoluer des **applications métier en architecture microservices** : Spring Boot ou Micronaut côté serveur, Angular ou Vue.js côté interface. Prochaine étape : **intégrer l'IA dans les applications métier**.
+Je conçois et fais évoluer des **applications métier en architecture microservices** : Spring Boot ou Micronaut côté serveur, Angular ou Vue.js côté interface.
+
+Je développe déjà avec l'**IA** : GitHub Copilot en mission pour les tests, la documentation et la revue de code, Claude Code sur mes projets, avec chaque sortie relue et validée. Depuis novembre 2026, je suis la formation **AI Engineer** d'OpenClassrooms pour l'intégrer dans les applications métier.
 
 <table>
   <tr>
@@ -57,6 +59,15 @@ Je conçois et fais évoluer des **applications métier en architecture microser
     </td>
   </tr>
   <tr>
+    <td>👕 <b><a href="https://github.com/dimitrilory44/P02-requeter-services-ia">Segmentation de vêtements</a></b></td>
+    <td>Projet de ma formation AI Engineer : isoler chaque vêtement d'une photo avec un modèle pré-entraîné (SegFormer), exécuté en local et évalué sur 50 photos annotées.</td>
+    <td>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+      <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+      <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FF9D00?style=flat-square&logo=huggingface&logoColor=white">
+    </td>
+  </tr>
+  <tr>
     <td>🌐 <b><a href="https://github.com/dimitrilory44/dimitrilory44.github.io">Portfolio</a></b></td>
     <td>Un site, deux lectures : une version pour les recruteurs et un <a href="https://dimitrilory44.github.io/#dev">mode développeur</a> où mon parcours se lit comme une API.</td>
     <td>
@@ -91,6 +102,11 @@ Je conçois et fais évoluer des **applications métier en architecture microser
     <td><b>DevOps</b></td>
     <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gitlab,git" alt="Docker, Kubernetes, AWS, GitLab, Git"></td>
     <td>Docker · GitLab CI · ArgoCD · Kubernetes · AWS</td>
+  </tr>
+  <tr>
+    <td><b>IA</b></td>
+    <td align="center">🤖</td>
+    <td>GitHub Copilot · Claude Code · en formation : Python, machine learning, deep learning</td>
   </tr>
   <tr>
     <td><b>Qualité</b></td>
